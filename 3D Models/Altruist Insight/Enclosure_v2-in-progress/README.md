@@ -1,42 +1,54 @@
 # Altruist Insight — wall enclosure without screen (in progress)
 
 Wall-mounted version of the Insight enclosure for a board without the e-ink screen.
-Based on Enclosure_v1; the board, the bumper stack and the screws are the same.
+The device hangs upside down in a wall frame: USB-C at the bottom, CO2 sensor facing the room.
+The frame fits over a standard wall junction box or sticks to a flat wall.
 
-![Back cover](back-preview.png)
+![Device in the wall frame](preview.png)
+
+![Wall frame](preview-wall-frame.png)
 
 ## What changed from Enclosure_v1
 
-- **Front_Part**: the screen window and the glass pocket are closed. This side faces the wall
-  and has two 15 × 50 mm recesses for double-sided 3M strips.
-- **Back_Part_with_CO2_hood**: the SCD41 hood (Ø22 mm, 6 side slots) is part of the cover,
-  not glued on. The Up / Down / Set button windows are closed — no buttons without a screen.
-  The Ø3 mm reboot hole stays. Desktop leg bosses removed.
-- **Wall_Frame**: new. Screw it to the wall (2 countersunk screws) or stick it with 3M strips;
-  the device slides in from the top, USB-C on top.
-- Button caps, leg, screws for the leg and the USB cover from v1 are not used.
+- **Front_Part**: the screen window and the glass pocket are closed. This side faces the wall.
+- **Middle_Frame**: the bumper and the clear LED ring are one part. Four 10 × 3.6 mm windows
+  over the board LEDs (bottom left when mounted) let the light out.
+- **Back_Part**: no button windows (no buttons without a screen), no desktop leg bosses.
+  Embossed "sensors.social" and "Altruist" lettering. The Ø3 mm reboot hole stays.
+- **CO2_Cap**: separate square cap over the SCD41, 8 side slots. Snaps into the Back_Part
+  with 4 split pins.
+- **Wall_Frame**: new. Screw holes Ø4.2 mm, countersunk to Ø8.5: one on the centre line and two
+  at ±30.15 mm, which fits both 60 mm (EU) and 60.3 mm (UK) junction box screws. On the wall side,
+  two 20 mm wide, 0.4 mm deep pads for 3M Command strips (19 mm), so the strip stands proud of
+  the frame. The device slides in from the top.
+- Button caps, the leg and its screws from v1 are not used.
 
 ## Parts
 
 | File | Qty | Notes |
 |------|-----|-------|
 | Front_Part.stl | 1 | |
-| Clear_Bumper_Part.stl | 1 | transparent (LED ring); clear PETG |
-| Bumper_Part.stl | 1 | |
-| Back_Part_with_CO2_hood.stl | 1 | print outer side up, tree supports under the plate (inside) |
+| Middle_Frame.stl | 1 | tree supports from the build plate only, under the screw corners and the loops |
+| Back_Part.stl | 1 | outer side down |
+| CO2_Cap.stl | 1 | top down, no supports |
 | Wall_Frame.stl | 1 | |
-| Altruist_Insight_wall.f3d | — | Fusion source |
+| ../Enclosure_v1/STL/Clear_USB_Port_Cover.stl | 1 | clear USB-C insert, from v1 |
+| Altruist_Insight_wall.f3d | — | Fusion source: device |
+| Altruist_Insight_wall_frame.f3d | — | Fusion source: wall frame |
 
-Bought: 4 × M2 pan-head self-tapping screws, about 6 mm, at the bumper corners (as in v1).
+Bought: 4 × M2 pan-head self-tapping screws, about 6 mm, at the corners (as in v1).
+Wall: 2–3 countersunk screws into the junction box, or 2 × 3M Command strips.
 
 ## Assembly
 
-1. Board into the Front_Part pocket, components up, USB-C to the top edge.
-2. Clear bumper, then bumper on top; 4 × M2 screws through the bumper corners and the board.
-3. Snap the back cover into the bumper.
-4. Slide the device into the Wall_Frame from the top.
+1. Board into the Front_Part pocket, components up. The board is wider than the Middle_Frame
+   opening, so it goes in first.
+2. Middle_Frame on top; 4 × M2 screws through the corners and the board.
+3. Snap the Back_Part into the Middle_Frame, then press the CO2_Cap into the Back_Part.
+4. Screw or stick the Wall_Frame to the wall, slide the device in from the top, USB-C down.
 
 ## Status
 
-Front, bumpers and wall frame printed and assembled on 30.11.2026 (PLA, Bambu H2D).
-The back cover with the integrated hood and without button windows is not printed yet.
+Printed and assembled on 4–7.12.2026 (PLA Basic, Bambu H2D and X1C): all parts fit, the
+Middle_Frame prints clean with supports, the 3M strips fit the Wall_Frame pads.
+The clear USB-C insert is not test-fitted yet.
